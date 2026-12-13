@@ -39,11 +39,11 @@ python3 ~/.claude/skills/blog-writer/scripts/blog_lint.py --selftest
 
 ### Use
 
-Ask for a post the way you normally would, for example:
+The skill is manual-only (`disable-model-invocation: true`): the agent never loads it on its own. Invoke it with the slash command and your request, for example:
 
-- "Write up our move from Redis to Postgres for the eng blog. Here's what happened: ..."
-- "Need a post targeting 'postgres partial index' for backend devs."
-- "Rewrite this post so it sounds less like AI, keep the code and the slug."
+- `/blog-writer Write up our move from Redis to Postgres for the eng blog. Here's what happened: ...`
+- `/blog-writer Need a post targeting "postgres partial index" for backend devs.`
+- `/blog-writer Rewrite this post so it sounds less like AI, keep the code and the slug.`
 
 ## License
 

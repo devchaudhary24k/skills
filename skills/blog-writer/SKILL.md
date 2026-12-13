@@ -1,6 +1,7 @@
 ---
 name: blog-writer
 description: Write blog posts and long-form articles that read like a skilled human wrote them and are built to rank in Google and get cited by AI answers, with technical and developer content as the specialty. Use this whenever the user asks for a blog post, article, tutorial, engineering blog post, postmortem or migration write-up, "how we built X", explainer, guide, how-to, listicle, review, comparison ("X vs Y"), opinion piece, or SEO content, or asks to rewrite, refresh, or humanize an existing post, even if they only give a topic or a keyword ("write up our move from Redis to Postgres for the eng blog", "need a post for 'postgres partial index'", "something on zone 2 training"). Covers search intent, outline, title and meta, the draft itself, and a final pass that strips AI writing tells.
+disable-model-invocation: true
 ---
 
 # Blog writer
